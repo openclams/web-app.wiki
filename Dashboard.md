@@ -2,4 +2,4 @@ After the initial setup you will see the dashboard:
 
 [[images/dashboard.JPG]]
 
-The button on the top-left opens the sidebar, as indicated by the blue dotted lines.
+1. This button on the top-left opens the sidebar, as indicated by the blue dotted lines.
