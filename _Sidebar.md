@@ -1,2 +1,2 @@
 # Table of contents
-* [Dashboard](../Dashboard)
+* [Dashboard](Dashboard)
