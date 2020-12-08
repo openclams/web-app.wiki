@@ -1,1 +1,1 @@
-This part of the user manual will show you how to setup a first project with the OpenClams GUI.
+This part of the user manual will show you how to setup a new project with the OpenClams GUI.
