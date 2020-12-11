@@ -8,5 +8,6 @@ First, click on the "Add Project" button found on the dashboard. A new dialog wi
 3. A project description can be given here.
 4. You can select the cloud services that you want to use in your application here.\
 **Important: You can't change these regions after creating the project.**
-If you don't see anything here, you probably haven't setup the serviceCatalog correctly. See the [web-app readme](../blob/master/README.md) for further instructions.
+If you don't see anything here, you probably haven't setup the serviceCatalog correctly.\
+See the [web-app readme](../blob/master/README.md) for further instructions.
 5. Finally you can create the new project by clicking on the "Create"-button.
