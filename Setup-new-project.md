@@ -1,7 +1,7 @@
 This part of the user manual will show you how to setup a new project with the OpenClams GUI.
 First, click on the "Add Project" button found on the dashboard. A new dialog will pop up, as seen in the picture:
 
-[[images/newProject.jpg]]
+[[images/newProject.png]]
 
 1. You can type in a name for the project.
 2. Here you can specify the name of the project owner.
