@@ -10,3 +10,5 @@ The buttons are marked with a blue number and explained in the following:
 5. Credits to the developers are found here.
 6. This leads to an option where you can provide feedback to the developers (currently not implemented).
 7. To get started and add a new project use this button. A detailed [guide to setup a new project can be found here](Setup%20new%20project).
+8.
+9. Clicking on the name of the project or the "Open" button will open this project and the [project overview screen](Project%20overview) will be displayed.
