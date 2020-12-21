@@ -12,3 +12,5 @@ The buttons are marked with a blue number and explained in the following:
 7. To get started and add a new project use this button. A detailed [guide to setup a new project can be found here](Setup%20new%20project).
 8.
 9. Clicking on the name of the project or the "Open" button will open this project and the [project overview screen](Project%20overview) will be displayed.
+10. With the "pencil" button you can edit the project name and description. Changing the cloud providers is not possible.
+11. A click on the "trash can" button will delete the project.
